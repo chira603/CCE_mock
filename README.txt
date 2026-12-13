@@ -1,5 +1,0 @@
-CCE Exam Studio
-Extract the entire ZIP to a folder, then open index.html in Chrome, Firefox or Edge. No server or internet required. Keep data.js and assets next to index.html.
-20 source PDFs, 100 questions each. Papers 7 and 8 (ViewFile (6) and (7)) have the same source paper name and content and are retained as supplied.
-Mock timer: 50 seconds x 100 = 83:20 total. Early submission is allowed. Practice answers lock after selection. Cancelled questions excluded from score. Language toggle uses the original bilingual paper, not machine translation. Image-based source content is preserved as images; native text is selectable. Automated extraction was checked for question counts, option presence and answer keys, not manually proofread word by word.
-Expanded edition: 31 papers, 3,100 entries. Papers 21–31 follow upload order. Papers 21 and 31 have duplicate source content. Paper 24 uses original vector-rendered question/option images rather than selectable text. Language-specific questions retain their source language. Automated extraction is not a manual proofread.
